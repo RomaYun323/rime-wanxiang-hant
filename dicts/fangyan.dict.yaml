@@ -2,13 +2,15 @@
 # encoding: utf-8
 #https://github.com/amzxyz/rime-wanxiang-data
 # ------- 方言-------
-# 詞庫維護中避免當成爛詞刪除，獨立維護，以明確用途
+# 词库维护中避免当成烂词删除，独立维护，以明确用途
 ---
 name: fangyan
 version: "LTS"
 sort: by_weight
 ...
-#北方方言-晉方言-大包片-大同小片
+嗍粉克不咯	suō fěn kè bù gē
+嬎蛋	fàn dàn
+#北方方言-晋方言-大包片-大同小片
 紅話	hóng huà
 勾留	gōu liú
 呱嗒	guā dā
@@ -63,14 +65,14 @@ sort: by_weight
 結殼子	jié ké zǐ
 個圈兒頭	gè quān er tóu
 個生兒	gè shēng ér
-兜兒	dōu ér
+兜兒	dōu er
 不逮子	bú dài zǐ
 不逮兒	bú dài ér
 個鬧	gè nào
 家巴巧兒	jiā bā qiǎo ér
-狗娃兒	gǒu wá ér
-貓娃兒	māo wá ér
-雞娃兒	jī wá ér
+狗娃兒	gǒu wá er
+貓娃兒	māo wá er
+雞娃兒	jī wá er
 屎介	shǐ jiè
 個督	gè dū
 條出	tiáo chū
@@ -82,7 +84,7 @@ sort: by_weight
 莫坡	mò pō
 眼扎毛	yǎn zhā máo
 個拜	gè bài
-個澇指窩兒	gè lào zhǐ wō ér
+個澇指窩兒	gè lào zhǐ wō er
 溜天	liū tiān
 擺咧	bǎi liě
 爬長	pá cháng
@@ -172,7 +174,7 @@ sort: by_weight
 夾瘋楞症	jiā fēng léng zhèng
 愣七砍八	lèng qī kǎn bā
 陳裏圪色	chén lǐ gē sè
-精說白道	jīng shuō bái dào
+精説白道	jīng shuō bái dào
 跌東舀西	diē dōng yǎo xī
 仄愣散偏	zè lèng sàn piān
 毛反帶亂	máo fǎn dài luàn
@@ -192,7 +194,7 @@ sort: by_weight
 打牙訕嘴	dǎ yá shàn zuǐ
 嘴尖毛長	zuǐ jiān máo cháng
 閃深踏淺	shǎn shēn tà qiǎn
-橫攪順說	héng jiǎo shùn shuō
+橫攪順説	héng jiǎo shùn shuō
 成裏八色	chéng lǐ bā sè
 變眉失臉	biàn méi shī liǎn
 歪三仄愣	wāi sān zè lèng
@@ -200,7 +202,7 @@ sort: by_weight
 鬼七裂八	guǐ qī liè bā
 雲山霧罩	yún shān wù zhào
 磨鼻蹭癢	mó bí cèng yǎng
-寡鼻六說	guǎ bí liù shuō
+寡鼻六説	guǎ bí liù shuō
 多鼻咳嗽	duō bí ké sòu
 油鼻圪嚼	yóu bí gē jué
 陰言鬼語	yīn yán guǐ yǔ
@@ -232,7 +234,7 @@ sort: by_weight
 胡支也扯	hú zhī yě chě
 急刁瓦搶	jí diāo wǎ qiǎng
 尖言詐語	jiān yán zhà yǔ
-講經說法	jiǎng jīng shuō fǎ
+講經説法	jiǎng jīng shuō fǎ
 扇扇達達	shàn shàn dá dá
 私由作翻	sī yóu zuò fān
 跌跟搶頭	diē gēn qiǎng tóu
@@ -254,7 +256,7 @@ sort: by_weight
 死求一記	sǐ qiú yí jì
 禿嘴笨舌	tū zuǐ bèn shé
 四大不挨	sì dà bù āi
-討吃亂鬼	tǎo chī luàn guǐ
+討喫亂鬼	tǎo chī luàn guǐ
 十齜賴害	shí zī lài hài
 軟腰裂垮	ruǎn yāo liè kuǎ
 圪連前蛋	gē lián qián dàn
@@ -280,7 +282,7 @@ sort: by_weight
 抽柚抽柚	chōu yòu chōu yòu
 錯前摸後	cuò qián mō hòu
 打雜烙毛	dǎ zá lào máo
-#北方方言-西南官話
+#北方方言-西南官话
 㮟㮟角角	kā kā jiǎo jiǎo
 日白	rì bái	3
 廝兒	sī ér	54
@@ -289,10 +291,10 @@ sort: by_weight
 耳矢	ěr shǐ
 𢱟耳矢	chǎn ěr shǐ
 𬲹𬲹	māng māng
-#吳方言
+#吴方言
 交春	jiāo chūn
 交秋	jiāo qiū
-借手	jiè shǒu
+藉手	jiè shǒu
 濟手	jì shǒu
 順手	shùn shǒu
 借眼	jiè yǎn
@@ -301,7 +303,7 @@ sort: by_weight
 借腳	jiè jiǎo
 濟腳	jì jiǎo
 順腳	shùn jiǎo
-借手面	jiè shǒu miàn
+藉手面	jiè shǒu miàn
 濟手面	jì shǒu miàn
 順手面	shùn shǒu miàn
 姆媽	mǔ mā
@@ -332,7 +334,7 @@ sort: by_weight
 恰得苦	qià dé kǔ
 恰點酒	qià diǎn jiǔ
 恰點東西	qià diǎn dōng xi
-#粵方言
+#粤方言
 飽咗	bǎo zuo
 睇戲	dì xì
 埋數	mái shù
